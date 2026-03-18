@@ -1,0 +1,7 @@
+{
+  "name": "dias-vividos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
