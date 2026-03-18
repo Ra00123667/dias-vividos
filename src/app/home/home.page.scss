@@ -1,27 +1,130 @@
-#container {
+.custom-bg {
+  --background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+}
+
+.center-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+}
+
+.main-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(15px);
+  padding-bottom: 10px;
+}
+
+ion-card-title {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #3880ff;
+  margin-bottom: 8px;
+}
+
+ion-card-subtitle {
+  font-size: 1rem;
+}
+
+.input-section {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  margin-bottom: 25px;
+  
+  .input-icon {
+    font-size: 2.2rem;
+    color: #92949c;
+    margin-right: 15px;
+  }
+  
+  ion-input {
+    flex: 1;
+    --border-radius: 12px;
+  }
+}
+
+.calc-btn {
+  margin-top: 20px;
+  height: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  --box-shadow: 0 4px 15px rgba(56, 128, 255, 0.4);
+}
+
+.results-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.result-number-container {
   text-align: center;
+  margin: 35px 0;
+  background: linear-gradient(135deg, #3880ff, #5260ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  .big-number {
+    font-size: 5rem;
+    font-weight: 900;
+    display: block;
+    line-height: 1.1;
+  }
+
+  .label-days {
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 5px;
+    display: inline-block;
+  }
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
+.curiosities-card {
   margin: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  background: var(--ion-color-light);
+  border-radius: 15px;
+  border: 1px solid var(--ion-color-light-shade);
+
+  ion-card-header {
+    padding-bottom: 5px;
+    padding-top: 15px;
+  }
+
+  ion-card-subtitle {
+    font-weight: 700;
+    color: var(--ion-color-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+  }
+
+  ul {
+    padding-left: 20px;
+    margin-top: 12px;
+    
+    li {
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+      color: var(--ion-color-dark-tint);
+    }
+  }
 }
 
-#container a {
-  text-decoration: none;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
